@@ -1,0 +1,2 @@
+# Procedural-Voxel-Rendering-and-Dynamic-Rotation-for-Realistic-Architectural-Visualization
+This project implements a procedural voxel rendering system featuring physically-inspired shading, directional light simulation, and multi-frame camera rotation. The optimized computational pipeline enables stable, high-fidelity 3D visualization of architectural structures using large-scale geometric manipulation.
